@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árbol del Conocimiento - UMSA</title>
+  <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body>
+  <!-- Contenedor 3D -->
+  <div id="canvas-container"></div>
+  
+  <!-- UI Overlay -->
+  <div id="ui-overlay">
+    <!-- Header -->
+    <header id="header">
+      <div class="logo">
+        <span class="icon">🌳</span>
+        <div>
+          <h1>Árbol del Conocimiento</h1>
+          <p>Carrera de Informática - UMSA</p>
+        </div>
+      </div>
+      <div id="stats">
+        <span id="explored-count">0</span> nodos explorados
+      </div>
+    </header>
+
+    <!-- Panel de información (oculto por defecto) -->
+    <aside id="info-panel" class="hidden">
+      <button id="close-panel" class="close-btn">✕</button>
+      <div id="panel-content">
+        <!-- Se llena dinámicamente -->
+      </div>
+    </aside>
+
+    <!-- Controles -->
+    <div id="controls">
+      <div class="control-section">
+        <h3>⌨️ Controles</h3>
+        <ul>
+          <li><kbd>Click + Drag</kbd> Rotar</li>
+          <li><kbd>Scroll</kbd> Zoom</li>
+          <li><kbd>Click Nodo</kbd> Info</li>
+          <li><kbd>R</kbd> Reset</li>
+          <li><kbd>H</kbd> Ocultar UI</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
